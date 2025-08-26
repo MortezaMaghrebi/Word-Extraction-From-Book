@@ -1,0 +1,19 @@
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.exe.config
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.exe
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.pdb
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.csprojResolveAssemblyReference.cache
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.Form1.resources
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.Properties.Resources.resources
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.csproj.GenerateResource.Cache
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.exe
+c:\users\asus\documents\visual studio 2015\Projects\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.pdb
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.exe.config
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.exe
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\bin\Debug\ExtractWordsFromBook.pdb
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.csprojAssemblyReference.cache
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.Form1.resources
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.Properties.Resources.resources
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.csproj.GenerateResource.cache
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.csproj.CoreCompileInputs.cache
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.exe
+C:\Users\Morteza\Documents\GitClone\ExtractWordsFromBook\ExtractWordsFromBook\obj\Debug\ExtractWordsFromBook.pdb
